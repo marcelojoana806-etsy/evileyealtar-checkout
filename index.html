@@ -3,37 +3,47 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EvilEyeAltar — Continue to Etsy</title>
+<title>EvilEyeAltar — Your Cart — Continue to Etsy</title>
 <style>
-  body { margin:0; font-family: Georgia, 'Times New Roman', serif; background:#f7f1e5; color:#2b2118;
-         display:flex; align-items:center; justify-content:center; min-height:100vh; }
-  .card { text-align:center; max-width:520px; padding:40px 28px; }
-  .eye { font-size:56px; }
-  h1 { font-size:22px; letter-spacing:3px; margin:10px 0 4px; }
-  .sub { font-size:12px; letter-spacing:2px; color:#8a6d3b; text-transform:uppercase; }
-  p { font-size:16px; line-height:1.55; }
-  a.btn { display:block; margin:12px auto; padding:13px 20px; max-width:420px; background:#2b2118; color:#f7f1e5;
+  body { margin:0; font-family: Georgia, 'Times New Roman', serif; background:#f7f1e5; color:#2b2118; }
+  .wrap { max-width:640px; margin:0 auto; padding:36px 20px 48px; }
+  .brand { text-align:center; }
+  .eye { font-size:52px; }
+  h1 { font-size:22px; letter-spacing:3px; margin:8px 0 2px; text-align:center; }
+  .sub { font-size:12px; letter-spacing:2px; color:#8a6d3b; text-transform:uppercase; text-align:center; }
+  h2 { font-size:19px; margin:28px 0 6px; }
+  .item { display:flex; gap:14px; align-items:center; background:#fffdf8; border:1px solid #e3d5bd;
+          border-radius:8px; padding:12px; margin:10px 0; }
+  .item img { width:74px; height:74px; object-fit:cover; border-radius:6px; }
+  .item .info { flex:1; }
+  .item .name { font-size:15px; line-height:1.35; }
+  .item .meta { font-size:13px; color:#6b5a43; margin-top:3px; }
+  .item .price { font-size:15px; white-space:nowrap; }
+  .total { display:flex; justify-content:space-between; font-size:18px; margin:18px 2px 6px; font-weight:bold; }
+  a.btn { display:block; text-align:center; margin:12px 0; padding:13px 20px; background:#2b2118; color:#f7f1e5;
           text-decoration:none; border-radius:6px; font-size:16px; }
-  a.btn:hover { background:#4a3826; }
-  .note { font-size:13px; color:#6b5a43; }
+  a.btn.small { margin:8px 0 2px; padding:10px 14px; font-size:14px; }
+  .note { font-size:13px; color:#6b5a43; text-align:center; }
   @media (prefers-color-scheme: dark) {
-    body { background:#171310; color:#f0e6d6; } .note { color:#b8a888; }
-    a.btn { background:#c9a227; color:#171310; }
+    body { background:#171310; color:#f0e6d6; } .item { background:#221c16; border-color:#4a3a26; }
+    .item .meta, .note { color:#b8a888; } a.btn { background:#c9a227; color:#171310; }
   }
 </style>
 </head>
 <body>
-<div class="card">
-  <div class="eye">👁️</div>
+<div class="wrap">
+  <div class="brand"><div class="eye">👁️</div></div>
   <h1>EVILEYEALTAR</h1>
   <div class="sub">Surrealist Jewelry</div>
-  <div id="content"><p>Taking you to Etsy to complete your purchase…</p></div>
-  <p class="note">Secure checkout on Etsy · evileyealtar.etsy.com</p>
+  <div id="content"><p style="text-align:center">Loading your cart…</p></div>
+  <p class="note">Secure checkout on Etsy · evileyealtar.etsy.com · Free shipping</p>
 </div>
 <script>
+var CATALOG = {"4632103158": {"t": "Black Swan Brooch with Clear Accents", "p": 100.0, "img": "https://i.etsystatic.com/65811441/r/il/bc90e2/8979629450/il_fullxfull.8979629450_98h8.jpg", "link": "https://www.etsy.com/listing/4632103158/black-swan-brooch-with-clear-accents"}, "4632095607": {"t": "Evil Eye Tassel Brooch with Blue Iris and Gold-Tone Lashes", "p": 170.0, "img": "https://i.etsystatic.com/65811441/r/il/8bdeaf/8979612510/il_fullxfull.8979612510_fku6.jpg", "link": "https://www.etsy.com/listing/4632095607/evil-eye-tassel-brooch-with-blue-iris"}, "4632099314": {"t": "A clear-accented dome tops a gold-tone eye and a sculpted hand. The three shapes form a long drop", "p": 152.0, "img": "https://i.etsystatic.com/65811441/r/il/58b2cc/8979577420/il_fullxfull.8979577420_qxe9.jpg", "link": "https://www.etsy.com/listing/4632099314/a-clear-accented-dome-tops-a-gold-tone"}, "4632092358": {"t": "Phoenix Brooch with Purple Accents and Gold-Tone Tail", "p": 106.0, "img": "https://i.etsystatic.com/65811441/r/il/d5477c/8979510788/il_fullxfull.8979510788_1rp7.jpg", "link": "https://www.etsy.com/listing/4632092358/phoenix-brooch-with-purple-accents-and"}, "4632087528": {"t": "Gold-Tone Drop Earrings with Sculpted Ear Motifs and Lock Charms", "p": 104.0, "img": "https://i.etsystatic.com/65811441/r/il/957c60/9027241419/il_fullxfull.9027241419_87jt.jpg", "link": "https://www.etsy.com/listing/4632087528/gold-tone-drop-earrings-with-sculpted"}, "4632081166": {"t": "Adjustable Gold-Tone Evil Eye Ring, Clear Accents, Open Band", "p": 36.0, "img": "https://i.etsystatic.com/65811441/r/il/698d5f/8979395086/il_fullxfull.8979395086_esb4.jpg", "link": "https://www.etsy.com/listing/4632081166/adjustable-gold-tone-evil-eye-ring-clear"}, "4632064457": {"t": "Multicolor Phoenix Brooch with Gold-Tone Wings and Pearly Accents", "p": 60.0, "img": "https://i.etsystatic.com/65811441/r/il/03470c/8979299992/il_fullxfull.8979299992_l1wd.jpg", "link": "https://www.etsy.com/listing/4632064457/multicolor-phoenix-brooch-with-gold-tone"}, "4595394649": {"t": "Textured Hoop Dangle Earrings, Gold or Silver Tone, Engraved Artful Gift", "p": 68.0, "img": "https://i.etsystatic.com/65811441/r/il/c88676/8725583479/il_fullxfull.8725583479_qhh8.jpg", "link": "https://www.etsy.com/listing/4595394649/textured-hoop-dangle-earrings-gold-or"}, "4593971252": {"t": "Silver Tone Eye Dangle Earrings, Clear Accent Post Back Jewelry, Artful Personality Inspired Gif", "p": 99.0, "img": "https://i.etsystatic.com/65811441/r/il/2504bc/8666218946/il_fullxfull.8666218946_9o1f.jpg", "link": "https://www.etsy.com/listing/4593971252/silver-tone-eye-dangle-earrings-clear"}, "4593216560": {"t": "Custom Eye Statement Earrings, Personalized Back Engraving, Black Bead Radial Dangle Jewelry", "p": 149.0, "img": "https://i.etsystatic.com/65811441/r/il/be397b/8707920891/il_fullxfull.8707920891_pgvb.jpg", "link": "https://www.etsy.com/listing/4593216560/custom-eye-statement-earrings"}, "4581728188": {"t": "Personalized Crying Eye Brooch, 24K Gold-Plated Statement Pin with Articulated Teardrop Dangles", "p": 110.0, "img": "https://i.etsystatic.com/65811441/r/il/8f1a1f/8619310659/il_fullxfull.8619310659_qrg1.jpg", "link": "https://www.etsy.com/listing/4581728188/personalized-crying-eye-brooch-24k-gold"}, "4508776286": {"t": "Silver Evil Eye Brooch, Blue Crystal Tassel Fringe, Dark Academia Amulet Pin", "p": 139.0, "img": "https://i.etsystatic.com/65811441/r/il/72e09f/8043092958/il_fullxfull.8043092958_cxe4.jpg", "link": "https://www.etsy.com/listing/4508776286/silver-evil-eye-brooch-blue-crystal"}, "4582578416": {"t": "Personalized 24K Gold-Plated Eye Brooch, Crystal Fringe Pin, Custom Engraved Name (110mm)", "p": 139.0, "img": "https://i.etsystatic.com/65811441/r/il/cafe01/8625817091/il_fullxfull.8625817091_agks.jpg", "link": "https://www.etsy.com/listing/4582578416/personalized-24k-gold-plated-eye-brooch"}, "4591289035": {"t": "Personalized 24K Gold Plated Blue Stone Clip-On Earrings, Laser Engraved Cocktail Jewelry", "p": 169.0, "img": "https://i.etsystatic.com/65811441/r/il/595b6e/8644869892/il_fullxfull.8644869892_gb70.jpg", "link": "https://www.etsy.com/listing/4591289035/custom-engraved-24k-gold-plated-clip-on"}, "4590435874": {"t": "Custom Red Eye Earrings, Personalized Back Engraving, Gold Tone Post Back Statement Gift", "p": 88.0, "img": "https://i.etsystatic.com/65811441/r/il/f04101/8685925469/il_fullxfull.8685925469_ks8v.jpg", "link": "https://www.etsy.com/listing/4590435874/custom-red-eye-earrings-personalized"}, "4588977291": {"t": "Personalized Evil Eye Stud Earrings, Pav\u00e9 Crystal, Gold Clip On Engraved", "p": 88.0, "img": "https://i.etsystatic.com/65811441/r/il/87015a/8627061514/il_fullxfull.8627061514_bdzm.jpg", "link": "https://www.etsy.com/listing/4588977291/personalized-evil-eye-stud-earrings-pave"}, "4586595648": {"t": "Custom Eye Earrings | 24k Gold Plated Handmade Statement Jewelry with Clear Faceted Stones", "p": 58.0, "img": "https://i.etsystatic.com/65811441/r/il/dbb90e/8608739548/il_fullxfull.8608739548_m4vq.jpg", "link": "https://www.etsy.com/listing/4586595648/custom-eye-earrings-24k-gold-plated"}, "4575187441": {"t": "Custom Logo Keychain, Personalized Key Ring, Laser Engraved Bag Charm", "p": 18.95, "img": "https://i.etsystatic.com/65811441/r/il/f74dd6/8570776107/il_fullxfull.8570776107_1457.jpg", "link": "https://www.etsy.com/listing/4575187441/custom-logo-keychain-personalized-key"}, "4574576204": {"t": "Custom Logo Keychain, Personalized Key Ring, Laser Engraved Bag Charm", "p": 20.0, "img": "https://i.etsystatic.com/65811441/r/il/ab2f61/8566038549/il_fullxfull.8566038549_10vf.jpg", "link": "https://www.etsy.com/listing/4574576204/custom-logo-keychain-personalized-key"}, "4574079371": {"t": "Eyeball Keychain, Surreal Eye Key Ring, Novelty Eyeball Bag Charm", "p": 18.0, "img": "https://i.etsystatic.com/65811441/r/il/d9f54b/8514548600/il_fullxfull.8514548600_lqtg.jpg", "link": "https://www.etsy.com/listing/4574079371/eyeball-keychain-surreal-eye-key-ring"}};
 (function () {
   var SHOP = 'https://evileyealtar.etsy.com';
   function listingUrl(id) { return 'https://www.etsy.com/listing/' + id; }
+  function money(n) { return '$' + n.toFixed(2); }
   var qs = new URLSearchParams(window.location.search);
   var raw = qs.get('products') || '';
   var items = [];
@@ -42,7 +52,7 @@
       var bits = part.split(':');
       var id = (bits[0] || '').trim();
       var qty = parseInt(bits[1], 10);
-      if (/^\d{6,}$/.test(id)) items.push({ id: id, qty: isNaN(qty) ? 1 : qty });
+      if (/^\d{6,}$/.test(id)) items.push({ id: id, qty: isNaN(qty) || qty < 1 ? 1 : qty });
     });
   }
   if (items.length === 0) {
@@ -50,24 +60,41 @@
     if (/^\d{6,}$/.test(alt)) items.push({ id: alt, qty: 1 });
   }
   var box = document.getElementById('content');
+  if (items.length === 0) {
+    box.innerHTML = '<p style="text-align:center">Taking you to our Etsy shop…</p>' +
+      '<a class="btn" href="' + SHOP + '">Go to EvilEyeAltar on Etsy →</a>';
+    setTimeout(function () { window.location.replace(SHOP); }, 1500);
+    return;
+  }
+  var total = 0, known = true;
+  var html = '<h2>Your cart</h2>';
+  items.forEach(function (it) {
+    var p = CATALOG[it.id];
+    if (p) {
+      total += p.p * it.qty;
+      html += '<div class="item"><img src="' + p.img + '" alt="">' +
+        '<div class="info"><div class="name">' + p.t + '</div>' +
+        '<div class="meta">Quantity: ' + it.qty + ' · ' + money(p.p) + ' each</div>' +
+        '<a class="btn small" href="' + p.link + '">Checkout this item on Etsy →</a></div>' +
+        '<div class="price">' + money(p.p * it.qty) + '</div></div>';
+    } else {
+      known = false;
+      html += '<div class="item"><div class="info"><div class="name">Etsy item ' + it.id + '</div>' +
+        '<div class="meta">Quantity: ' + it.qty + '</div>' +
+        '<a class="btn small" href="' + listingUrl(it.id) + '">Checkout this item on Etsy →</a></div></div>';
+    }
+  });
+  if (known) html += '<div class="total"><span>Total</span><span>' + money(total) + ' USD</span></div>';
+  html += '<p class="note">Checkout is completed securely on Etsy. ' +
+          (items.length === 1 ? 'Taking you to this item on Etsy now…' : 'Open each item to complete its checkout on Etsy.') + '</p>';
   if (items.length === 1) {
-    var url = listingUrl(items[0].id);
-    box.innerHTML = '<p>Taking you to Etsy to complete your purchase…</p>' +
-      '<a class="btn" href="' + url + '">Continue to this item on Etsy →</a>' +
-      '<p class="note">If you are not redirected automatically, tap the button above.</p>';
-    setTimeout(function () { window.location.replace(url); }, 600);
-  } else if (items.length > 1) {
-    var html = '<p>Your items are waiting for you on Etsy. Checkout is completed on each item\u2019s Etsy page:</p>';
-    items.forEach(function (it) {
-      html += '<a class="btn" href="' + listingUrl(it.id) + '">Item ' + it.id +
-              (it.qty > 1 ? ' × ' + it.qty : '') + ' — View &amp; buy on Etsy →</a>';
-    });
+    var only = CATALOG[items[0].id];
+    var url = only ? only.link : listingUrl(items[0].id);
+    html += '<a class="btn" href="' + url + '">Continue to Etsy checkout →</a>';
     box.innerHTML = html;
+    setTimeout(function () { window.location.replace(url); }, 3500);
   } else {
-    box.innerHTML = '<p>Taking you to our Etsy shop…</p>' +
-      '<a class="btn" href="' + SHOP + '">Go to EvilEyeAltar on Etsy →</a>' +
-      '<p class="note">If you are not redirected automatically, tap the button above.</p>';
-    setTimeout(function () { window.location.replace(SHOP); }, 1200);
+    box.innerHTML = html;
   }
 })();
 </script>
